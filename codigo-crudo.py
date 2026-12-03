@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 """
 =============================================================================================
-CÓDIGO CRUDO DE RESPALDO: PROYECTO "sittner-salvatore-campos-mareco"
+CÓDIGO CRUDO DE RESPALDO: PROYECTO GDELT SPORTS PIPELINE
 =============================================================================================
 Este script contiene el código Python/PySpark crudo y completo utilizado en el notebook
-'sittner-salvatore-campos-mareco.ipynb', el cual da soporte a todo lo expuesto en las
+'gdelt2.ipynb', el cual da soporte a todo lo expuesto en las
 presentaciones interactivas ("Pipeline GDELT" y "Análisis PySpark").
 
 Estructura del archivo:

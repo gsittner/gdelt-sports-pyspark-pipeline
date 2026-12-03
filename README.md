@@ -15,7 +15,7 @@ Estructura del Repositorio
 
 Instrucciones de Ejecución
 
-Autores
+Autor
 
 🎯 Contexto y Objetivo
 
@@ -66,8 +66,8 @@ HTML/CSS (Maquetación de la interfaz interactiva)
 📁 Estructura del Repositorio
 
 📦 gdelt-sports-pipeline
- ┣ 📜 sittner-salvatore-campos-mareco.ipynb       # 📊 Presentación interactiva y dashboards
- ┣ 📜 sittner_salvatore_campos_mareco_crudo_2.py  # ⚙️ Motor ETL, Scraping y PySpark (Backend)
+ ┣ 📜 gdelt2.ipynb                                # 📊 Presentación interactiva y dashboards
+ ┣ 📜 codigo-crudo.py                             # ⚙️ Motor ETL, Scraping y PySpark (Backend)
  ┣ 📜 README.md                                   # 📖 Documentación del proyecto
  ┗ 📂 data/                                       # (Generado localmente)
    ┣ 📜 gdelt_deportes_semana_completa.csv        # Extracción cruda deduplicada
@@ -82,7 +82,7 @@ Opción A: Google Colab (Recomendada)
 
 El entorno ideal para probar la interfaz visual interactiva sin configuraciones locales complejas.
 
-Subir el archivo sittner-salvatore-campos-mareco.ipynb a Google Colab.
+Subir el archivo gdelt2.ipynb a Google Colab.
 
 Ejecutar las celdas en orden. El script detectará el entorno, instalará dependencias, descargará los lotes en vivo e inicializará la sesión de Spark de forma transparente.
 
@@ -99,17 +99,11 @@ pip install pyspark pandas plotly seaborn matplotlib beautifulsoup4 requests
 
 Ejecutar el motor de datos:
 
-python sittner_salvatore_campos_mareco_crudo_2.py
+python codigo-crudo.py
 
 
-👥 Autores
+👤 Autor
 
-Sittner
-
-Salvatore
-
-Campos
-
-Mareco
+Germán Sittner
 
 Proyecto desarrollado para demostrar competencias integrales en la ingeniería y visualización de grandes volúmenes de datos.
